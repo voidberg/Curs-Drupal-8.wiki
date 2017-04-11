@@ -2,7 +2,7 @@ Welcome to the Curs-Drupal-8 wiki!
 
 ## Proiecte
 
-* [Lista de proiecte]()
+* [Lista de proiecte](https://github.com/voidberg/Curs-Drupal-8/wiki/Proiecte)
 
 ## Resurse video
 
