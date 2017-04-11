@@ -1,5 +1,9 @@
 Welcome to the Curs-Drupal-8 wiki!
 
+## Proiecte
+
+* [Lista de proiecte]()
+
 ## Resurse video
 
 * [The Drupal 8 Beginner Tutorial Class](https://www.youtube.com/playlist?list=PLtaXuX0nEZk9MKY_ClWcPkGtOEGyLTyCO)
