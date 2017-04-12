@@ -19,7 +19,17 @@ Welcome to the Curs-Drupal-8 wiki!
 
 * [Build Your First Drupal 8 Site in 1 Hour](https://www.youtube.com/playlist?list=PLtaXuX0nEZk-Mer_a_P1sp0mroJGVs6TK)
 
-## Articole, tutoriale
+## Articole, tutoriale specifice Drupal
 
 * [Building modules with Drupal 8](https://docs.acquia.com/article/building-modules-drupal-8)
 * [A practical guide to building basic Drupal 8 modules](https://www.drupal.org/docs/8/creating-custom-modules/a-practical-guide-to-building-basic-drupal-8-modules)
+
+## Lecții interactive PHP
+
+* [PHP - Codecademy](https://www.codecademy.com/learn/php)
+* [Learn PHP](http://www.learn-php.org/)
+* [PHP - Sololearn](https://www.sololearn.com/Course/PHP/)
+
+## Articole, tutoriale specifice PHP
+
+* [PHP, The right way](http://www.phptherightway.com/)
